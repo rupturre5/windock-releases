@@ -1,0 +1,14 @@
+WinDock
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It contains parts of these projects by the same author, rewritten in C++:
+
+QuickExplorer, QuickCopy    Apache-2.0    the installer, the languages
+S3 Tool                     Apache-2.0    the themes
+
+Files are found with the engine of QuickSearch, by the same author, compiled in unchanged.
+
+The weather comes from Open-Meteo.com (CC BY 4.0), when it is turned on.
+
+The colour values of the themes come from the gedit style schemes at
+https://github.com/mig/gedit-themes.
