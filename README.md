@@ -5,13 +5,13 @@ macOS, GNOME or Unity. Free, with no licence keys.
 
 This repository holds only the program files; the source code is not public.
 
-## Download WinDock 0.1.28
+## Download WinDock 0.1.29
 
 Click the file name to download it. Older versions are under [Releases](https://github.com/rupturre5/windock-releases/releases).
 
 | File | For | Size | SHA-256 |
 |---|---|---|---|
-| [WinDock-Setup.exe](https://github.com/rupturre5/windock-releases/releases/download/v0.1.28/WinDock-Setup.exe) | install, update or remove | 4.1 MB | `6169a5a45adc6e2de34817e15f95e7f2c046bff1674ecb09124f28df1f3e9d3f` |
+| [WinDock-Setup.exe](https://github.com/rupturre5/windock-releases/releases/download/v0.1.29/WinDock-Setup.exe) | install, update or remove | 4.3 MB | `35d4d2fa55232bbaf113bb9ee3ecd79983245726fa5b584b523e43d4740d36e6` |
 
 The file is not signed, so Windows may warn at the first start.
 
